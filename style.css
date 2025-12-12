@@ -15,19 +15,24 @@ body{
     background-color: darksalmon;
     border: 2px solid black;
      margin-top: 100px;
-  
+     display: flex;
+     flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap:10px;
+    
 }
    
 
 .b1{
     height:150px;
     width:150px;
-    margin-left: 10px;
-    margin-top: 10px;
+   
+
     font-size: 100px;
     color:coral;
-    padding: 10px;
-    
+   
+
 }
 
 .reset{
@@ -39,4 +44,16 @@ body{
 .hide{
     color:chocolate;
     display: none; 
+     justify-content: center;
 }
+p{
+    color:chocolate;
+
+     justify-content: center;
+}
+#new-btn{
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;}
+
