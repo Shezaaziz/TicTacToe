@@ -1,0 +1,42 @@
+h1{
+    text-align: center;
+}
+body{
+    background-color: burlywood;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+}
+
+ .game{
+    height:500px;
+ width:500px;
+    background-color: darksalmon;
+    border: 2px solid black;
+     margin-top: 100px;
+  
+}
+   
+
+.b1{
+    height:150px;
+    width:150px;
+    margin-left: 10px;
+    margin-top: 10px;
+    font-size: 100px;
+    color:coral;
+    padding: 10px;
+    
+}
+
+.reset{
+    height: 50px;
+    width:100px;
+    margin-top: 10px;
+   align-items: center;
+}
+.hide{
+    color:chocolate;
+    display: none; 
+}
